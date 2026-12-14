@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ctxpack"
+version = "0.1.0"
+description = "Pack a repo into one LLM-ready file that fits your token budget: focus ranking, signature outlines, secret redaction. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["llm", "context", "ai", "claude", "chatgpt", "prompt", "repo", "vibe-coding"]
+classifiers = ["Programming Language :: Python :: 3", "Environment :: Console"]
+
+[project.scripts]
+ctxpack = "ctxpack.cli:main"
+
+[tool.setuptools]
+packages = ["ctxpack"]
